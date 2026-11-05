@@ -11,9 +11,11 @@
     ],
     "peripherals": [
         "controller",
-        "sd2sp2",
+        "gba_link_cable",
         "sd_gecko",
-        "gba_link_cable"
+        "sd2sp2",
+        "mmce",
+        "gcloader"
     ],
     "license": {
         "spdx": "GPL-3.0-only",
