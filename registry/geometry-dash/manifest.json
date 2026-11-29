@@ -1,0 +1,67 @@
+{
+    "name": "Geometry Dash",
+    "author": "RobTop Games, Alsainz",
+    "description_short": "Rhythm-based action platformer. Jump and fly through obstacle-filled levels synced to the music, where one hit sends you back to the start.",
+    "description_long": "Guide your icon through fast levels packed with spikes, saws and gaps, timed to each level's soundtrack. Portals switch you between cube, ship, ball, UFO, wave, robot and spider modes, and change gravity, speed and size mid-run. Play the official main levels, unlock icons in the Icon Kit, and add custom levels from .gmd files with their songs. Online levels and the level editor are not included.",
+    "category": "games",
+    "platforms": [
+        "gamecube",
+        "panasonic_q"
+    ],
+    "peripherals": [
+        "controller",
+        "sd_gecko",
+        "sd2sp2"
+    ],
+    "license": {
+        "spdx": "LicenseRef-Proprietary",
+        "url": "https://github.com/Alsainz1/geometrydash-gamecube#licenses",
+        "notes": "Unofficial fan port. Geometry Dash and its assets, levels and music are the property of RobTop Games and their respective rights holders. Port code derived from GD3DS is under CC BY-SA 4.0."
+    },
+    "source": {
+        "type": "github_release",
+        "repository": "Alsainz1/geometrydash-gamecube",
+        "asset_pattern": "gdgc-*.zip"
+    },
+    "treatments": [
+        {
+            "treatment": "archive.extract",
+            "arguments": [
+                "gdgc-*.zip",
+                "."
+            ]
+        },
+        {
+            "treatment": "contents.delete",
+            "arguments": [
+                "*.iso"
+            ]
+        },
+        {
+            "treatment": "contents.move",
+            "arguments": [
+                "gdgc/*.dol",
+                "apps/geometry-dash/default.dol"
+            ]
+        },
+        {
+            "treatment": "contents.move",
+            "arguments": [
+                "gdgc/",
+                "gdgc/"
+            ]
+        },
+        {
+            "treatment": "contents.mkdir",
+            "arguments": [
+                "gdgc/external_levels"
+            ]
+        },
+        {
+            "treatment": "contents.mkdir",
+            "arguments": [
+                "gdgc/saved_songs"
+            ]
+        }
+    ]
+}
