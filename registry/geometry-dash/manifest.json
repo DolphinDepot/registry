@@ -62,6 +62,13 @@
             "arguments": [
                 "gdgc/saved_songs"
             ]
+        },
+        {
+            "treatment": "registry.copy",
+            "arguments": [
+                "opening.bnr",
+                "apps/geometry-dash/opening.bnr"
+            ]
         }
     ]
 }
