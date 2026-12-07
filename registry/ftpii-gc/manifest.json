@@ -2,7 +2,7 @@
   "name": "FTPii GC",
   "author": "fdsal01 (FTPii GC); leo60228 (GameCube port); joedj (original FTPii)",
   "description_short": "Updated GameCube FTPii fork with SD2SP2, GC Loader and SD Gecko support.",
-  "description_long": "An updated fork of the original FTPii FTP server for Nintendo GameCube, based on leo60228\u2019s GameCube port. Access SD2SP2, GC Loader and SD Gecko in Memory Card Slots A and B over the network. Upload, download and manage files using standard FTP clients without removing your SD cards. GC Loader write support depends on firmware.",
+  "description_long": "An updated fork of the original FTPii FTP server for Nintendo GameCube, based on leo60228’s GameCube port. Access SD2SP2, GC Loader and SD Gecko in Memory Card Slots A and B over the network. Upload, download and manage files using standard FTP clients without removing your SD cards. GC Loader write support depends on firmware.",
   "category": "utilities",
   "platforms": [
     "gamecube"
@@ -16,7 +16,7 @@
   "license": {
     "spdx": "NOASSERTION",
     "url": "https://github.com/fdsal01/ftpii-gc/blob/main/LICENSES.txt",
-    "notes": "Original FTPii is zlib-licensed. The source includes original and third-party license notices. The complete fork and bundled dependencies have not been independently license-audited."
+    "notes": "Application source: Zlib. Linked dependencies retain their respective licenses. See LICENSES.txt for original and third-party notices, including Newlib, Libgloss and GCC runtime terms. Independent provenance and exact installed runtime package verification remain limited."
   },
   "source": {
     "type": "github_release",
