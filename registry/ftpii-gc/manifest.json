@@ -2,7 +2,7 @@
   "name": "FTPii GC",
   "author": "fdsal01 (FTPii GC); leo60228 (GameCube port); joedj (original FTPii)",
   "description_short": "Updated GameCube FTPii fork with SD2SP2, GC Loader and SD Gecko support.",
-  "description_long": "An updated fork of the original FTPii FTP server for Nintendo GameCube, based on leo60228’s GameCube port. Access SD2SP2, GC Loader and SD Gecko in Memory Card Slots A and B over the network. Upload, download and manage files using standard FTP clients without removing your SD cards. GC Loader write support depends on firmware.",
+  "description_long": "An updated fork of the original FTPii FTP server for Nintendo GameCube, based on leo60228's GameCube port. Access SD2SP2, GC Loader and SD Gecko in Memory Card Slots A and B over the network. Upload, download and manage files using standard FTP clients without removing your SD cards. GC Loader write support depends on firmware.",
   "category": "utilities",
   "platforms": [
     "gamecube"
