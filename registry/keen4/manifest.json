@@ -1,0 +1,41 @@
+{
+    "name": "Commander Keen 4: Secret of the Oracle",
+    "author": "rvansoest (port), Omnispeak authors",
+    "description_short": "Commander Keen 4 via Omnispeak at 60 fps, with CRT look and scanlines. Bring your own game files.",
+    "description_long": "Omnispeak on the GameCube: 60 fps, 1-pixel scrolling, smooth scaling, scanlines, soft palette and CRT look in the game's options menu. Saving works without a keyboard; L/R answer yes/no. A jump, B pogo, X fire. No game data included: you need your own copy.",
+    "category": "games",
+    "platforms": [
+        "gamecube"
+    ],
+    "peripherals": [
+        "controller",
+        "sd_gecko",
+        "sd2sp2"
+    ],
+    "license": {
+        "spdx": "GPL-2.0-or-later",
+        "url": "https://github.com/rvansoest/keen-gc/blob/main/LICENSE"
+    },
+    "source": {
+        "type": "github_release",
+        "repository": "rvansoest/keen-gc",
+        "asset_pattern": "keen4-gc-*.zip"
+    },
+    "treatments": [
+        {
+            "treatment": "archive.extract",
+            "arguments": [
+                "keen4-gc-*.zip",
+                "."
+            ]
+        }
+    ],
+    "external_resources": [
+        {
+            "type": "assets",
+            "label": "Commander Keen 4 game files (required)",
+            "url": "https://github.com/rvansoest/keen-gc#install",
+            "notes": "Not included. Copy AUDIO.CK4, EGAGRAPH.CK4 and GAMEMAPS.CK4 from your own copy into apps/keen4/ next to default.dol."
+        }
+    ]
+}

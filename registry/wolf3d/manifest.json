@@ -1,0 +1,41 @@
+{
+    "name": "Wolfenstein 3D",
+    "author": "rvansoest (port), id Software, Wolf4SDL and Intenseflow authors",
+    "description_short": "Wolfenstein 3D with twin stick controls, 640x400 and CRT filters. Bring your own game files.",
+    "description_long": "Twin stick controls with L to run, adjustable turn speed, D-pad weapon select and rumble; the classic layout stays available. 640x400 high resolution at 60 fps, smooth scaling, scanlines, CRT look, crosshair and FPS counter. No game data included: you need your own copy.",
+    "category": "games",
+    "platforms": [
+        "gamecube"
+    ],
+    "peripherals": [
+        "controller",
+        "sd_gecko",
+        "sd2sp2"
+    ],
+    "license": {
+        "spdx": "GPL-2.0-only",
+        "url": "https://github.com/rvansoest/wolf3d-gc/blob/main/LICENSE"
+    },
+    "source": {
+        "type": "github_release",
+        "repository": "rvansoest/wolf3d-gc",
+        "asset_pattern": "wolf3d-gc-*.zip"
+    },
+    "treatments": [
+        {
+            "treatment": "archive.extract",
+            "arguments": [
+                "wolf3d-gc-*.zip",
+                "."
+            ]
+        }
+    ],
+    "external_resources": [
+        {
+            "type": "assets",
+            "label": "Wolfenstein 3D game files (required)",
+            "url": "https://github.com/rvansoest/wolf3d-gc#install",
+            "notes": "Not included. Copy the *.WL6 files from your own copy of Wolfenstein 3D (Steam: folder base) into apps/wolf3d/ next to default.dol."
+        }
+    ]
+}
