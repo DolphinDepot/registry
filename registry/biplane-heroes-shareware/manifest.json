@@ -2,26 +2,24 @@
     "name": "Biplane Heroes (Shareware)",
     "author": "Paul D. Price",
     "description_short": "Earn your wings in a 3D biplane flight school, then fly combat: rings, balloons, strafing runs, dogfights, a battleship and a desert convoy.",
-    "description_long": "The shareware edition of Biplane Heroes: the first mission of each of the seven mission types (four flight-school tests and three combat missions), plus Open Sky free flight with the hang glider. Fly the Finch or the Pelican, land on the runway to score a medal, and get a flight-school demonstration before your first flight. The full version is available at itch.io. Needs about 34 MB free on the SD card; saves to the memory card in slot A.",
+    "description_long": "The shareware edition of Biplane Heroes: the first mission of each of the seven mission types (four flight-school tests and three combat missions), plus Open Sky free flight with the hang glider. Fly the Finch or the Pelican, land on the runway to score a medal, and get a flight-school demonstration before your first flight. The full version is available at pauldprice.itch.io. Needs about 42 MB free on the SD card and an SD adapter the game can reach (SD2SP2 in serial port 2, or an SD Gecko in memory card slot A or B). Progress is saved to save.bin on the SD card; logbooks from the earlier shareware release are read once from a memory card in slot A, and memory cards are never written.",
     "category": "games",
     "platforms": [
         "gamecube"
     ],
     "peripherals": [
         "controller",
-        "memory_card",
         "sd2sp2",
-        "sd_gecko",
-        "gcloader"
+        "sd_gecko"
     ],
     "license": {
         "spdx": "NOASSERTION",
-        "notes": "Shareware by Paul D. Price; the author permits free redistribution of the unmodified shareware release, including through Dolphin Depot. Includes libogc (zlib-style, with RTEMS BSD portions), libfat (BSD-style), minimp3 (CC0) and newlib; notices and licence texts are in the release zip."
+        "notes": "Shareware by Paul D. Price / Price Video Entertainment; the author permits free redistribution of the unmodified shareware release, including through Dolphin Depot. Runs on its own GameCube runtime: contains no libogc, libfat or other devkitPro GameCube library code and no Nintendo code. Includes minimp3 (CC0), the Poppins font (SIL OFL 1.1), newlib and libgcc (permissive licences); notices and licence texts are in the release zip."
     },
     "source": {
         "type": "itchio",
         "creator": "pauldprice",
-        "game": "biplane-heroes-shareware",
+        "game": "biplane-heroes",
         "upload": "BiplaneHeroesShareware_DolphinDepot*",
         "format": "zip"
     },
@@ -29,7 +27,7 @@
         {
             "treatment": "archive.extract",
             "arguments": [
-                "biplane-heroes-shareware.zip",
+                "biplane-heroes.zip",
                 "."
             ]
         },
