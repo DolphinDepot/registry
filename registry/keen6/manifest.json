@@ -1,8 +1,8 @@
 {
     "name": "Commander Keen 6: Aliens Ate My Babysitter!",
-    "author": "rvansoest (port), Omnispeak authors",
-    "description_short": "Commander Keen 6 via Omnispeak at 60 fps, with CRT look and scanlines. Bring your own game files.",
-    "description_long": "Omnispeak on the GameCube: 60 fps, 1-pixel scrolling, smooth scaling, scanlines, soft palette and CRT look in the game's options menu. Saving works without a keyboard; L/R answer yes/no. A jump, B pogo, X fire. No game data included: you need your own copy.",
+    "author": "rvansoest, Omnispeak authors",
+    "description_short": "Travel to Fribbulus Xax to rescue Keen's babysitter Molly from the Bloogs.",
+    "description_long": "When the Bloogs kidnap Molly and threaten to eat her, Billy Blaze puts on his helmet and heads for their home planet. Jump and pogo through Fribbulus Xax as Commander Keen to find Molly before dinner. The GameCube version is based on Omnispeak.",
     "category": "games",
     "platforms": [
         "gamecube"
@@ -33,9 +33,9 @@
     "external_resources": [
         {
             "type": "assets",
-            "label": "Commander Keen 6 game files (required)",
+            "label": "Commander Keen 6 game files",
             "url": "https://github.com/rvansoest/keen-gc#install",
-            "notes": "Not included. Copy AUDIO.CK6, EGAGRAPH.CK6 and GAMEMAPS.CK6 from your own copy into apps/keen6/ next to default.dol. The helper files shipped are for version 1.4."
+            "notes": "Copy AUDIO.CK6, EGAGRAPH.CK6 and GAMEMAPS.CK6 from your own copy into apps/keen6/ next to default.dol. The helper files shipped are for version 1.4."
         }
     ]
 }

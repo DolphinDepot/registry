@@ -1,8 +1,8 @@
 {
     "name": "Commander Keen 4: Secret of the Oracle",
-    "author": "rvansoest (port), Omnispeak authors",
-    "description_short": "Commander Keen 4 via Omnispeak at 60 fps, with CRT look and scanlines. Bring your own game files.",
-    "description_long": "Omnispeak on the GameCube: 60 fps, 1-pixel scrolling, smooth scaling, scanlines, soft palette and CRT look in the game's options menu. Saving works without a keyboard; L/R answer yes/no. A jump, B pogo, X fire. No game data included: you need your own copy.",
+    "author": "rvansoest, Omnispeak authors",
+    "description_short": "Explore the Shadowlands and rescue the guardians of the Oracle to uncover the Shikadi's plans.",
+    "description_long": "Billy Blaze picks up a radio message about a plot to destroy the galaxy. As Commander Keen, he heads to Gnosticus IV to consult the Oracle, only to find that its guardians have been kidnapped. Cross the Shadowlands and bring the Council back together. The GameCube version is based on Omnispeak.",
     "category": "games",
     "platforms": [
         "gamecube"
@@ -33,9 +33,9 @@
     "external_resources": [
         {
             "type": "assets",
-            "label": "Commander Keen 4 game files (required)",
+            "label": "Commander Keen 4 game files",
             "url": "https://github.com/rvansoest/keen-gc#install",
-            "notes": "Not included. Copy AUDIO.CK4, EGAGRAPH.CK4 and GAMEMAPS.CK4 from your own copy into apps/keen4/ next to default.dol."
+            "notes": "Copy AUDIO.CK4, EGAGRAPH.CK4 and GAMEMAPS.CK4 from your own copy into apps/keen4/ next to default.dol."
         }
     ]
 }

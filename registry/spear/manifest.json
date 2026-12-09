@@ -1,8 +1,8 @@
 {
     "name": "Spear of Destiny",
-    "author": "rvansoest (port), id Software, Wolf4SDL and Intenseflow authors",
-    "description_short": "Spear of Destiny with twin stick controls, 640x400 and CRT filters. Bring your own game files.",
-    "description_long": "Twin stick controls with L to run, adjustable turn speed, D-pad weapon select and rumble; the classic layout stays available. 640x400 high resolution at 60 fps, smooth scaling, scanlines, CRT look, crosshair and FPS counter. No game data included: you need your own copy.",
+    "author": "rvansoest, id Software",
+    "description_short": "Infiltrate Castle Nuremberg as B.J. Blazkowicz and recover the stolen Spear of Destiny.",
+    "description_long": "During World War II, the Nazis steal the Spear of Destiny and hide it in Castle Nuremberg. As Allied agent B.J. Blazkowicz, fight your way through the fortress to recover the relic in this prequel to Wolfenstein 3D. The GameCube version is based on Intenseflow.",
     "category": "games",
     "platforms": [
         "gamecube"
@@ -33,9 +33,9 @@
     "external_resources": [
         {
             "type": "assets",
-            "label": "Spear of Destiny game files (required)",
+            "label": "Spear of Destiny game files",
             "url": "https://github.com/rvansoest/wolf3d-gc#install",
-            "notes": "Not included. Copy the *.SOD files from your own copy of Spear of Destiny (Steam: folder base/m1) into apps/spear/ next to default.dol."
+            "notes": "Copy the *.SOD files from your own copy of Spear of Destiny (Steam: folder base/m1) into apps/spear/ next to default.dol."
         }
     ]
 }

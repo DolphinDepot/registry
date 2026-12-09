@@ -1,22 +1,48 @@
 {
-  "name": "gcremote",
-  "author": "Roy Meijer",
-  "description_short": "Access your GameCube's SD cards, memory cards, discs and Game Boy cartridges from Windows Explorer or over FTP, SFTP or SSH.",
-  "description_long": "Use a Broadband Adapter to transfer files, rip discs, and back up or restore GameCube and Game Boy saves. Save backups and cartridge ROM caching are on by default. Supports FlippyDrive, the Game Boy Player and the GameCube Game Boy Advance Link Cable. GC Loader and MMCE have not been tested on a console.",
-  "category": "utilities",
-  "platforms": ["gamecube"],
-  "peripherals": ["bba", "controller", "flippydrive", "gcloader", "sd_gecko", "sd2sp2", "mmce", "memory_card", "disc", "gb_player", "gba_link_cable"],
-  "license": {
-    "spdx": "GPL-3.0-or-later",
-    "url": "https://github.com/Roy-Meijer/gcremote/blob/main/LICENSE"
-  },
-  "source": {
-    "type": "github_release",
-    "repository": "Roy-Meijer/gcremote",
-    "asset_pattern": "gcremote-*.zip"
-  },
-  "treatments": [
-    { "treatment": "archive.extract", "arguments": ["gcremote-*.zip", "."] },
-    { "treatment": "contents.move", "arguments": ["apps/gcremote/", "apps/gcremote/"] }
-  ]
+    "name": "gcremote",
+    "author": "Roy Meijer",
+    "description_short": "Access your GameCube's SD cards, memory cards, discs and Game Boy cartridges from Windows Explorer or over FTP, SFTP or SSH.",
+    "description_long": "Transfer files, rip discs, and back up or restore GameCube and Game Boy saves. Save backups and cartridge ROM caching are on by default.",
+    "category": "utilities",
+    "platforms": [
+        "gamecube"
+    ],
+    "peripherals": [
+        "bba",
+        "controller",
+        "flippydrive",
+        "gcloader",
+        "sd_gecko",
+        "sd2sp2",
+        "mmce",
+        "memory_card",
+        "disc",
+        "gb_player",
+        "gba_link_cable"
+    ],
+    "license": {
+        "spdx": "GPL-3.0-or-later",
+        "url": "https://github.com/Roy-Meijer/gcremote/blob/main/LICENSE"
+    },
+    "source": {
+        "type": "github_release",
+        "repository": "Roy-Meijer/gcremote",
+        "asset_pattern": "gcremote-*.zip"
+    },
+    "treatments": [
+        {
+            "treatment": "archive.extract",
+            "arguments": [
+                "gcremote-*.zip",
+                "."
+            ]
+        },
+        {
+            "treatment": "contents.move",
+            "arguments": [
+                "apps/gcremote/",
+                "apps/gcremote/"
+            ]
+        }
+    ]
 }

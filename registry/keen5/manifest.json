@@ -1,8 +1,8 @@
 {
     "name": "Commander Keen 5: The Armageddon Machine",
-    "author": "rvansoest (port), Omnispeak authors",
-    "description_short": "Commander Keen 5 via Omnispeak at 60 fps, with CRT look and scanlines. Bring your own game files.",
-    "description_long": "Omnispeak on the GameCube: 60 fps, 1-pixel scrolling, smooth scaling, scanlines, soft palette and CRT look in the game's options menu. Saving works without a keyboard; L/R answer yes/no. A jump, B pogo, X fire. No game data included: you need your own copy.",
+    "author": "rvansoest, Omnispeak authors",
+    "description_short": "Board the Shikadi's Armageddon Machine and stop it before it destroys the galaxy.",
+    "description_long": "The Oracle has revealed what the Shikadi are building. Follow them to the Korath system and guide Keen through the Omegamatic, past its robot guards and machinery, to shut it down before it fires. The GameCube version is based on Omnispeak.",
     "category": "games",
     "platforms": [
         "gamecube"
@@ -33,9 +33,9 @@
     "external_resources": [
         {
             "type": "assets",
-            "label": "Commander Keen 5 game files (required)",
+            "label": "Commander Keen 5 game files",
             "url": "https://github.com/rvansoest/keen-gc#install",
-            "notes": "Not included. Copy AUDIO.CK5, EGAGRAPH.CK5 and GAMEMAPS.CK5 from your own copy into apps/keen5/ next to default.dol."
+            "notes": "Copy AUDIO.CK5, EGAGRAPH.CK5 and GAMEMAPS.CK5 from your own copy into apps/keen5/ next to default.dol."
         }
     ]
 }
