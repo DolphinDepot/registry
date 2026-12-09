@@ -27,7 +27,7 @@
         {
             "treatment": "archive.extract",
             "arguments": [
-                "biplane-heroes.zip",
+                "biplane-heroes-shareware.zip",
                 "."
             ]
         },
