@@ -1,7 +1,7 @@
 {
     "name": "Commander Keen 5: The Armageddon Machine",
     "author": "rvansoest, Omnispeak authors",
-    "description_short": "Board the Shikadi's Armageddon Machine and stop it before it destroys the galaxy.",
+    "description_short": "Board the Shikadi's Armageddon Machine and stop it before it destroys the galaxy",
     "description_long": "The Oracle has revealed what the Shikadi are building. Follow them to the Korath system and guide Keen through the Omegamatic, past its robot guards and machinery, to shut it down before it fires. The GameCube version is based on Omnispeak.",
     "category": "games",
     "platforms": [
@@ -27,6 +27,13 @@
             "arguments": [
                 "keen5-gc-*.zip",
                 "."
+            ]
+        },
+        {
+            "treatment": "contents.move",
+            "arguments": [
+                "apps/keen5/",
+                "apps/keen5/"
             ]
         }
     ],

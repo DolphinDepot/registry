@@ -1,7 +1,7 @@
 {
     "name": "gcsh",
     "author": "rvansoest",
-    "description_short": "SSH server for the GameCube: shell, scp/sftp, screenshots and running DOLs over the network.",
+    "description_short": "SSH server for the GameCube: shell, scp/sftp, screenshots and running DOLs over the network",
     "description_long": "SSH server with ed25519 login: shell, scp and sftp to manage the SD card, upload a DOL over the network and start it at once, take screenshots, reset to your menu and measure network speed. Pair your key with one press of A. Includes an optional client script. For your LAN, not the internet.",
     "category": "utilities",
     "platforms": [
@@ -29,6 +29,13 @@
             "arguments": [
                 "gcsh-*.zip",
                 "."
+            ]
+        },
+        {
+            "treatment": "contents.move",
+            "arguments": [
+                "apps/gcsh/",
+                "apps/gcsh/"
             ]
         }
     ]

@@ -1,7 +1,7 @@
 {
     "name": "Wolfenstein 3D",
     "author": "rvansoest, id Software",
-    "description_short": "Escape Castle Wolfenstein as Allied agent B.J. Blazkowicz and take on the Nazi war machine.",
+    "description_short": "Escape Castle Wolfenstein as Allied agent B.J. Blazkowicz and take on the Nazi war machine",
     "description_long": "Captured during a mission behind enemy lines, B.J. Blazkowicz must fight his way out of Castle Wolfenstein. His escape is only the beginning: take on the forces of the Third Reich and foil their secret plans. The GameCube version is based on Intenseflow.",
     "category": "games",
     "platforms": [
@@ -27,6 +27,13 @@
             "arguments": [
                 "wolf3d-gc-*.zip",
                 "."
+            ]
+        },
+        {
+            "treatment": "contents.move",
+            "arguments": [
+                "apps/wolf3d/",
+                "apps/wolf3d/"
             ]
         }
     ],

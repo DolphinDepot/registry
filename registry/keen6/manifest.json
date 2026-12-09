@@ -1,7 +1,7 @@
 {
     "name": "Commander Keen 6: Aliens Ate My Babysitter!",
     "author": "rvansoest, Omnispeak authors",
-    "description_short": "Travel to Fribbulus Xax to rescue Keen's babysitter Molly from the Bloogs.",
+    "description_short": "Travel to Fribbulus Xax to rescue Keen's babysitter Molly from the Bloogs",
     "description_long": "When the Bloogs kidnap Molly and threaten to eat her, Billy Blaze puts on his helmet and heads for their home planet. Jump and pogo through Fribbulus Xax as Commander Keen to find Molly before dinner. The GameCube version is based on Omnispeak.",
     "category": "games",
     "platforms": [
@@ -27,6 +27,13 @@
             "arguments": [
                 "keen6-gc-*.zip",
                 "."
+            ]
+        },
+        {
+            "treatment": "contents.move",
+            "arguments": [
+                "apps/keen6/",
+                "apps/keen6/"
             ]
         }
     ],

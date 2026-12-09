@@ -1,7 +1,7 @@
 {
     "name": "Commander Keen 4: Secret of the Oracle",
     "author": "rvansoest, Omnispeak authors",
-    "description_short": "Explore the Shadowlands and rescue the guardians of the Oracle to uncover the Shikadi's plans.",
+    "description_short": "Explore the Shadowlands and rescue the guardians of the Oracle to uncover the Shikadi's plans",
     "description_long": "Billy Blaze picks up a radio message about a plot to destroy the galaxy. As Commander Keen, he heads to Gnosticus IV to consult the Oracle, only to find that its guardians have been kidnapped. Cross the Shadowlands and bring the Council back together. The GameCube version is based on Omnispeak.",
     "category": "games",
     "platforms": [
@@ -27,6 +27,13 @@
             "arguments": [
                 "keen4-gc-*.zip",
                 "."
+            ]
+        },
+        {
+            "treatment": "contents.move",
+            "arguments": [
+                "apps/keen4/",
+                "apps/keen4/"
             ]
         }
     ],

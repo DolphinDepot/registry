@@ -1,7 +1,7 @@
 {
     "name": "Spear of Destiny",
     "author": "rvansoest, id Software",
-    "description_short": "Infiltrate Castle Nuremberg as B.J. Blazkowicz and recover the stolen Spear of Destiny.",
+    "description_short": "Infiltrate Castle Nuremberg as B.J. Blazkowicz and recover the stolen Spear of Destiny",
     "description_long": "During World War II, the Nazis steal the Spear of Destiny and hide it in Castle Nuremberg. As Allied agent B.J. Blazkowicz, fight your way through the fortress to recover the relic in this prequel to Wolfenstein 3D. The GameCube version is based on Intenseflow.",
     "category": "games",
     "platforms": [
@@ -27,6 +27,13 @@
             "arguments": [
                 "spear-gc-*.zip",
                 "."
+            ]
+        },
+        {
+            "treatment": "contents.move",
+            "arguments": [
+                "apps/spear/",
+                "apps/spear/"
             ]
         }
     ],

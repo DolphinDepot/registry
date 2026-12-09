@@ -1,7 +1,7 @@
 {
     "name": "gcremote",
     "author": "Roy Meijer",
-    "description_short": "Access your GameCube's SD cards, memory cards, discs and Game Boy cartridges from Windows Explorer or over FTP, SFTP or SSH.",
+    "description_short": "Access your GameCube's SD cards, memory cards, discs and Game Boy cartridges from Windows Explorer or over FTP, SFTP or SSH",
     "description_long": "Transfer files, rip discs, and back up or restore GameCube and Game Boy saves. Save backups and cartridge ROM caching are on by default.",
     "category": "utilities",
     "platforms": [
