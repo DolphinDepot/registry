@@ -42,14 +42,20 @@
             "treatment": "contents.move",
             "arguments": [
                 "SpaceCadetPinball-gc.dol",
-                "apps/space-cadet-pinball/default.dol"
+                "apps/SpaceCadetPinball/default.dol"
             ]
         },
         {
             "treatment": "registry.copy",
             "arguments": [
                 "opening.bnr",
-                "apps/space-cadet-pinball/opening.bnr"
+                "apps/SpaceCadetPinball/opening.bnr"
+            ]
+        },
+        {
+            "treatment": "contents.mkdir",
+            "arguments": [
+                "apps/SpaceCadetPinball/Data"
             ]
         }
     ]
