@@ -1,0 +1,48 @@
+{
+    "name": "Spear of Destiny",
+    "author": "rvansoest, id Software",
+    "description_short": "Infiltrate Castle Nuremberg as B.J. Blazkowicz and recover the stolen Spear of Destiny",
+    "description_long": "During World War II, the Nazis steal the Spear of Destiny and hide it in Castle Nuremberg. As Allied agent B.J. Blazkowicz, fight your way through the fortress to recover the relic in this prequel to Wolfenstein 3D. The GameCube version is based on Intenseflow.",
+    "category": "games",
+    "platforms": [
+        "gamecube"
+    ],
+    "peripherals": [
+        "controller",
+        "sd_gecko",
+        "sd2sp2"
+    ],
+    "license": {
+        "spdx": "GPL-2.0-only",
+        "url": "https://github.com/rvansoest/wolf3d-gc/blob/main/LICENSE"
+    },
+    "source": {
+        "type": "github_release",
+        "repository": "rvansoest/wolf3d-gc",
+        "asset_pattern": "spear-gc-*.zip"
+    },
+    "treatments": [
+        {
+            "treatment": "archive.extract",
+            "arguments": [
+                "spear-gc-*.zip",
+                "."
+            ]
+        },
+        {
+            "treatment": "contents.move",
+            "arguments": [
+                "apps/spear/",
+                "apps/spear/"
+            ]
+        }
+    ],
+    "external_resources": [
+        {
+            "type": "assets",
+            "label": "Spear of Destiny game files",
+            "url": "https://github.com/rvansoest/wolf3d-gc#install",
+            "notes": "Copy the *.SOD files from your own copy of Spear of Destiny (Steam: folder base/m1) into apps/spear/ next to default.dol."
+        }
+    ]
+}

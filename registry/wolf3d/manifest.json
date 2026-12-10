@@ -1,0 +1,48 @@
+{
+    "name": "Wolfenstein 3D",
+    "author": "rvansoest, id Software",
+    "description_short": "Escape Castle Wolfenstein as Allied agent B.J. Blazkowicz and take on the Nazi war machine",
+    "description_long": "Captured during a mission behind enemy lines, B.J. Blazkowicz must fight his way out of Castle Wolfenstein. His escape is only the beginning: take on the forces of the Third Reich and foil their secret plans. The GameCube version is based on Intenseflow.",
+    "category": "games",
+    "platforms": [
+        "gamecube"
+    ],
+    "peripherals": [
+        "controller",
+        "sd_gecko",
+        "sd2sp2"
+    ],
+    "license": {
+        "spdx": "GPL-2.0-only",
+        "url": "https://github.com/rvansoest/wolf3d-gc/blob/main/LICENSE"
+    },
+    "source": {
+        "type": "github_release",
+        "repository": "rvansoest/wolf3d-gc",
+        "asset_pattern": "wolf3d-gc-*.zip"
+    },
+    "treatments": [
+        {
+            "treatment": "archive.extract",
+            "arguments": [
+                "wolf3d-gc-*.zip",
+                "."
+            ]
+        },
+        {
+            "treatment": "contents.move",
+            "arguments": [
+                "apps/wolf3d/",
+                "apps/wolf3d/"
+            ]
+        }
+    ],
+    "external_resources": [
+        {
+            "type": "assets",
+            "label": "Wolfenstein 3D game files",
+            "url": "https://github.com/rvansoest/wolf3d-gc#install",
+            "notes": "Copy the *.WL6 files from your own copy of Wolfenstein 3D (Steam: folder base) into apps/wolf3d/ next to default.dol."
+        }
+    ]
+}

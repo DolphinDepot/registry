@@ -1,0 +1,49 @@
+{
+    "name": "Dolphin Hifi",
+    "author": "rvansoest",
+    "description_short": "Music player: Jellyfin, Plex, MP3/FLAC from SD and internet radio, with cover art and equalizer",
+    "description_long": "Stream your own music from Jellyfin or Plex, play MP3 and FLAC from the SD card or tune into internet radio, with cover art, spectrum display, equalizer, shuffle/repeat, colour themes and a settings page in your browser. Music from the SD card needs no network adapter; Jellyfin, Plex, radio and the settings page do. Copy hifi/config.example.ini to config.ini to set up your servers.",
+    "category": "media",
+    "platforms": [
+        "gamecube"
+    ],
+    "peripherals": [
+        "controller",
+        "bba",
+        "eth2gc",
+        "sd_gecko",
+        "sd2sp2"
+    ],
+    "license": {
+        "spdx": "GPL-3.0-or-later",
+        "url": "https://github.com/rvansoest/dolphin-hifi/blob/main/LICENSE"
+    },
+    "source": {
+        "type": "github_release",
+        "repository": "rvansoest/dolphin-hifi",
+        "asset_pattern": "dolphin-hifi-*.zip"
+    },
+    "treatments": [
+        {
+            "treatment": "archive.extract",
+            "arguments": [
+                "dolphin-hifi-*.zip",
+                "."
+            ]
+        },
+        {
+            "treatment": "contents.move",
+            "arguments": [
+                "apps/dolphin-hifi/",
+                "apps/dolphin-hifi/"
+            ]
+        },
+        {
+            "treatment": "contents.move",
+            "arguments": [
+                "hifi/",
+                "hifi/"
+            ]
+        }
+    ]
+}
