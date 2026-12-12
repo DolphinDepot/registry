@@ -1,8 +1,8 @@
 {
     "name": "gcremote",
     "author": "Roy Meijer",
-    "description_short": "Access your GameCube's SD cards, memory cards, discs and Game Boy cartridges from Windows Explorer or over FTP, SFTP or SSH",
-    "description_long": "Transfer files, rip discs, and back up or restore GameCube and Game Boy saves. Save backups and cartridge ROM caching are on by default.",
+    "description_short": "SSH, FTP and SMB server on your GameCube. Access all your storage devices and games over the network.",
+    "description_long": "Access your GameCube's SD cards, memory cards, discs and Game Boy cartridges via the network from Windows Explorer (SMB), or with any FTP, SFTP, SCP or SSH client. Transfer files, rip discs, and back up or restore GameCube and Game Boy saves. Supports FlippyDrive, the Game Boy Player and the GameCube Game Boy Advance Link Cable. GC Loader and MMCE have not been tested on a console. See the GitHub repository for the manual.",
     "category": "utilities",
     "platforms": [
         "gamecube"
@@ -11,10 +11,8 @@
         "bba",
         "controller",
         "flippydrive",
-        "gcloader",
         "sd_gecko",
         "sd2sp2",
-        "mmce",
         "memory_card",
         "disc",
         "gb_player",
