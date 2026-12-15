@@ -17,11 +17,11 @@
     ],
     "license": {
         "spdx": "GPL-2.0-or-later",
-        "url": "https://github.com/extremscorner/neverball/blob/debian-wii/LICENSE.md"
+        "url": "https://github.com/gc-forever/neverball/blob/debian-wii/LICENSE.md"
     },
     "source": {
         "type": "github_actions",
-        "repository": "extremscorner/neverball",
+        "repository": "gc-forever/neverball",
         "workflow": "build.yml",
         "branch": "debian-wii",
         "artifact_pattern": "gamecube-neverball"
