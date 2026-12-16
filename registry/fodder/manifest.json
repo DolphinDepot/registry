@@ -1,0 +1,48 @@
+{
+    "name": "Cannon Fodder",
+    "author": "rvansoest, Sensible Software",
+    "description_short": "Lead your squad through mission after mission in the classic war game Cannon Fodder",
+    "description_long": "Recruit your squad and lead them through mission after mission: walk, shoot, throw grenades and try to keep your veterans alive, because every lost soldier gets a grave on the hill. The GameCube version is based on Open Fodder and plays the DOS CD version.",
+    "category": "games",
+    "platforms": [
+        "gamecube"
+    ],
+    "peripherals": [
+        "controller",
+        "sd_gecko",
+        "sd2sp2"
+    ],
+    "license": {
+        "spdx": "GPL-3.0-or-later",
+        "url": "https://github.com/rvansoest/fodder-gc/blob/main/LICENSE"
+    },
+    "source": {
+        "type": "github_release",
+        "repository": "rvansoest/fodder-gc",
+        "asset_pattern": "fodder-gc-*.zip"
+    },
+    "treatments": [
+        {
+            "treatment": "archive.extract",
+            "arguments": [
+                "fodder-gc-*.zip",
+                "."
+            ]
+        },
+        {
+            "treatment": "contents.move",
+            "arguments": [
+                "apps/fodder/",
+                "apps/fodder/"
+            ]
+        }
+    ],
+    "external_resources": [
+        {
+            "type": "assets",
+            "label": "Cannon Fodder game file",
+            "url": "https://github.com/rvansoest/fodder-gc#install",
+            "notes": "Copy CF_ENG.DAT from your own DOS CD version of Cannon Fodder into apps/fodder/Data/Dos_CD/."
+        }
+    ]
+}
