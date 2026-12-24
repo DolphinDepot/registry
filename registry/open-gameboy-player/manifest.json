@@ -1,0 +1,42 @@
+{
+    "name": "Open GameBoy Player",
+    "author": "999sian",
+    "description_short": "Free and open-source software for the Game Boy Player",
+    "description_long": "Plays Game Boy, Game Boy Color and Game Boy Advance cartridges through the Game Boy Player hardware. Offers Standard, Speedrun and High-Fidelity profiles, low-latency video modes, filters, frame interpolation and colour profiles. Requires a Game Boy Player. Early development. Not affiliated with Game Boy Interface.",
+    "category": "utilities",
+    "platforms": [
+        "gamecube"
+    ],
+    "peripherals": [
+        "controller",
+        "gb_player",
+        "sd_gecko",
+        "sd2sp2",
+        "gcloader"
+    ],
+    "license": {
+        "spdx": "MPL-2.0",
+        "url": "https://github.com/999sian/open-gameboy-player/blob/main/LICENSE"
+    },
+    "source": {
+        "type": "github_release",
+        "repository": "999sian/open-gameboy-player",
+        "asset_pattern": "open-gameboy-player-v*.zip"
+    },
+    "treatments": [
+        {
+            "treatment": "archive.extract",
+            "arguments": [
+                "open-gameboy-player-v*.zip",
+                "."
+            ]
+        },
+        {
+            "treatment": "contents.move",
+            "arguments": [
+                "apps/",
+                "apps/"
+            ]
+        }
+    ]
+}

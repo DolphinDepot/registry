@@ -1,0 +1,46 @@
+{
+    "name": "SameBoy GC",
+    "author": "999sian",
+    "description_short": "Game Boy, Game Boy Color and Super Game Boy emulator based on SameBoy",
+    "description_long": "A GameCube port of the SameBoy emulator with a video pipeline ported from Enhanced mGBA. Has a ROM browser, battery saves, save states, rewind, run-ahead, cheats and picture filters, and can play cartridges through the Game Boy Player. Supply your own ROMs. Work in progress.",
+    "category": "emulators",
+    "platforms": [
+        "gamecube"
+    ],
+    "peripherals": [
+        "controller",
+        "gb_player",
+        "gba_link_cable",
+        "sd_gecko",
+        "sd2sp2",
+        "mmce",
+        "bba",
+        "gcloader"
+    ],
+    "license": {
+        "spdx": "WTFPL AND MIT AND MPL-2.0",
+        "url": "https://github.com/999sian/sameboy-gc/blob/main/LICENSE",
+        "notes": "SameBoy GC's own code is WTFPL, the SameBoy core is MIT, and the shared Open GameBoy Player code is MPL-2.0. Library licenses are included in the release archive."
+    },
+    "source": {
+        "type": "github_release",
+        "repository": "999sian/sameboy-gc",
+        "asset_pattern": "sameboy-gc-v*.zip"
+    },
+    "treatments": [
+        {
+            "treatment": "archive.extract",
+            "arguments": [
+                "sameboy-gc-v*.zip",
+                "."
+            ]
+        },
+        {
+            "treatment": "contents.move",
+            "arguments": [
+                "apps/",
+                "apps/"
+            ]
+        }
+    ]
+}
