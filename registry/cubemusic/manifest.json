@@ -11,7 +11,8 @@
         "controller",
         "disc",
         "sd_gecko",
-        "sd2sp2"
+        "sd2sp2",
+        "gcloader"
     ],
     "license": {
         "spdx": "MIT",
