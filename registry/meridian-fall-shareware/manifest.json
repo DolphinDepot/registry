@@ -1,0 +1,42 @@
+{
+    "name": "Meridian Fall (Shareware)",
+    "author": "Paul D. Price",
+    "description_short": "Turn-based tactics in a painted storybook world: capture towns, build an army and out-think a computer that never cheats.",
+    "description_long": "The shareware edition of Meridian Fall: the tutorial, the three-mission prologue on Easy or Medium, and the Crossroads skirmish map against the computer. Command infantry, tanks and artillery, bring down enemy bombers, take towns and factories for funds, and use each commander's own strengths and power. The full version is available at pauldprice.itch.io. Needs about 250 MB free on the SD card. Progress is saved on the SD card; memory cards are not used.",
+    "category": "games",
+    "platforms": [
+        "gamecube"
+    ],
+    "peripherals": [
+        "controller",
+        "sd2sp2",
+        "sd_gecko"
+    ],
+    "license": {
+        "spdx": "NOASSERTION",
+        "notes": "Shareware by Paul D. Price / Price Video Entertainment; the author permits free redistribution of the unmodified shareware release, including through Dolphin Depot. Includes music by Kevin MacLeod (CC BY 4.0) and Musopen (public domain), the Cinzel, Alegreya Sans SC and Poppins fonts (SIL OFL 1.1), newlib and libgcc (permissive licenses); credits and license texts are in the release zip."
+    },
+    "source": {
+        "type": "itchio",
+        "creator": "pauldprice",
+        "game": "meridian-fall",
+        "upload": "MeridianFallShareware_DolphinDepot.zip",
+        "format": "zip"
+    },
+    "treatments": [
+        {
+            "treatment": "archive.extract",
+            "arguments": [
+                "meridian-fall.zip",
+                "."
+            ]
+        },
+        {
+            "treatment": "contents.move",
+            "arguments": [
+                "apps/meridian-fall-shareware/",
+                "apps/meridian-fall-shareware/"
+            ]
+        }
+    ]
+}
