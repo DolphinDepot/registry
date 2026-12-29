@@ -1,0 +1,42 @@
+{
+    "name": "Rolling Turtles",
+    "author": "Paul D. Price",
+    "description_short": "Roll your turtle down the chute, open the sail, glide over the sea and land on the targets. One to four players.",
+    "description_long": "A physics-based target glider. Build speed on the chute, choose your moment to open the sail, trade speed for height, then stall and drop onto pads that float far out at sea. Nine levels, changing weather, and a shop with grip, missiles and bombs. One to four players, taking turns or all together, with computer turtles to fill in. Needs about 40 MB on the SD card. The leaderboard is saved to save.bin there.",
+    "category": "games",
+    "platforms": [
+        "gamecube"
+    ],
+    "peripherals": [
+        "controller",
+        "sd2sp2",
+        "sd_gecko"
+    ],
+    "license": {
+        "spdx": "NOASSERTION",
+        "notes": "Copyright Paul D. Price / Price Video Entertainment; the author permits free redistribution of this unmodified release, including through Dolphin Depot. Music by Shane Ivers, https://www.silvermansound.com (CC BY 4.0). Includes newlib and libgcc (permissive licenses). Notices are in the release zip."
+    },
+    "source": {
+        "type": "itchio",
+        "creator": "pauldprice",
+        "game": "rolling-turtles-gamecube",
+        "upload": "RollingTurtles_DolphinDepot.zip",
+        "format": "zip"
+    },
+    "treatments": [
+        {
+            "treatment": "archive.extract",
+            "arguments": [
+                "rolling-turtles-gamecube.zip",
+                "."
+            ]
+        },
+        {
+            "treatment": "contents.move",
+            "arguments": [
+                "apps/rolling-turtles/",
+                "apps/rolling-turtles/"
+            ]
+        }
+    ]
+}
