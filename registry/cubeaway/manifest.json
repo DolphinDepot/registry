@@ -1,0 +1,39 @@
+{
+    "name": "Cubeaway",
+    "author": "Luke Towers",
+    "description_short": "Turn, open and pull apart a GameCube, part by part.",
+    "description_long": "Look inside a GameCube, on a GameCube. Turn the console, open the lid, see through the case and pull everything apart. Every part has a name and a short note on what it does, including the controllers, memory cards and popular add-ons. Needs a controller; the one on screen moves with the one in your hands.",
+    "category": "utilities",
+    "platforms": [
+        "gamecube",
+        "dolphin"
+    ],
+    "peripherals": [
+        "controller"
+    ],
+    "license": {
+        "spdx": "GPL-2.0-only",
+        "url": "https://github.com/PorpoiseGC/cubeaway/blob/main/LICENSE"
+    },
+    "source": {
+        "type": "github_release",
+        "repository": "PorpoiseGC/cubeaway",
+        "asset_pattern": "cubeaway-*-sd.zip"
+    },
+    "treatments": [
+        {
+            "treatment": "archive.extract",
+            "arguments": [
+                "cubeaway-*-sd.zip",
+                "."
+            ]
+        },
+        {
+            "treatment": "contents.move",
+            "arguments": [
+                "apps/",
+                "apps/"
+            ]
+        }
+    ]
+}
