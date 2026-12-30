@@ -40,34 +40,20 @@
         {
             "treatment": "contents.move",
             "arguments": [
-                "gdgc/*.dol",
-                "apps/geometry-dash/default.dol"
-            ]
-        },
-        {
-            "treatment": "contents.move",
-            "arguments": [
-                "gdgc/",
-                "gdgc/"
+                "apps/",
+                "apps/"
             ]
         },
         {
             "treatment": "contents.mkdir",
             "arguments": [
-                "gdgc/external_levels"
+                "apps/gdgc/external_levels"
             ]
         },
         {
             "treatment": "contents.mkdir",
             "arguments": [
-                "gdgc/saved_songs"
-            ]
-        },
-        {
-            "treatment": "registry.copy",
-            "arguments": [
-                "opening.bnr",
-                "apps/geometry-dash/opening.bnr"
+                "apps/gdgc/saved_songs"
             ]
         }
     ]
