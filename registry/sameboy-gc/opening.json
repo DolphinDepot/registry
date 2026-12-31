@@ -1,0 +1,10 @@
+{
+    "type": "BNR1",
+    "text": {
+        "gameNameShort": "SameBoy GC",
+        "developerNameShort": "999sian",
+        "gameTitle": "SameBoy GC",
+        "developerName": "999sian",
+        "description": "Game Boy and Game Boy Color emulator\nbased on SameBoy"
+    }
+}
